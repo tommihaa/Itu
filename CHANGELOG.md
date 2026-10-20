@@ -11,6 +11,14 @@ Kaikki merkittävät muutokset kirjataan tähän. Muoto noudattaa löyhästi
 > numerolla, aiemmat numerot ovat jälkikäteisiä nimilappuja jo tuotannossa olevalle
 > koodille. Tästä eteenpäin versio bumpataan ennen pushia, kuten Superjatsissa.
 
+## [0.13.3] – 2026-10-20
+
+### Muutettu
+- **Säännöt kertovat, miten Tilanne toimii NVDA:lla.** NVDA:n selaustilassa Vaihto+H on
+  NVDA:n oma otsikkonäppäin eikä mene pelille. Silloin tilanne kuuluu Tilanne-napista
+  Enterillä, ja kohdistustilassa (NVDA+välilyönti) Vaihto+H toimii. Tommin mittaus NVDA:lla
+  20.10.2026 Jaossa ja Superjatsissa.
+
 ## [0.13.2] – 2026-10-15
 
 ### Korjattu
