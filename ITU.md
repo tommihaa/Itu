@@ -43,7 +43,7 @@ Ota mukaan vain se, mitä keskustelu tarvitsee:
 - **Ei aikarajaa (Tommin päätös 14.10.2026).** Kierros päättyy vain lukitsemalla. Valinta on
   kaikille eikä piilotettu saavutettavuusasetus. Syy on ruudunlukija: ristikon rakentaminen
   kuulemalla vie moninkertaisen ajan. Aikaraja sulkisi pelaajan pois
-  (`DGAndroid/docs/YHTEYDENOTTO_NKL.md` › Grillaus 14.10.2026). Aikabonusta ei makseta, koska
+  (`Kaanon/docs/YHTEYDENOTTO_NKL.md` › Grillaus 14.10.2026). Aikabonusta ei makseta, koska
   aikaa ei mitata. Ennätyksillä on oma välilehti kuten muillakin kestoilla. Pistettä/min
   jättää ajattomat kierrokset pois, koska jakajaa ei ole. Haastelinkki lukitsee ajattomuuden
   kuten minkä tahansa muun keston.
@@ -364,7 +364,7 @@ Tahkomäärät: A8 I7 E6 O5 U4 Ä4 Y2 Ö1 / T5 N6 S5 K5 L4 M3 R3 H2 V2 J2 P1 D1 
   sanat, ajan varoitukset (60, 30, 10 s) ja tuloksen. Ruudun nimi on sarake A–U ja rivi
   1–21 (keskiruutu K11), ja sijainti sanotaan ennen sisältöä. Tilanne-nappi tai Vaihto+H
   lukee telineen, laudan sanat ja pisteet kerralla (pelkkä H on pelikirjain). Mittari on
-  Näkövammaisten liiton Ville Lammisen vastaus (`DGAndroid/docs/YHTEYDENOTTO_NKL.md`).
+  Näkövammaisten liiton Ville Lammisen vastaus (`Kaanon/docs/YHTEYDENOTTO_NKL.md`).
   Lauta on WAI-ARIA:n grid (rivit ja nimetyt ruudut, myös tyhjät), joten
   kosketusruudunlukijalla tyhjä ruutu valitaan nimellä (`docs/AUDITOINTI-RUUDUNLUKIJA.md`
   › I-2). Kohdistus on laudassa eikä ruudussa, koska kursorin siirto kuuluu jo live-alueelta.
