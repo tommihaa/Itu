@@ -33,6 +33,7 @@ import {
 } from "../domain/board";
 import type { WordJudge } from "../dict/judge";
 import { loadJudge } from "../dict/load";
+import { markVersionSeen, versionBadgeAttrs } from "./version-badge";
 import { DAWG_VERSION } from "../dict/builder";
 import {
   type ChallengePayload,
@@ -61,6 +62,7 @@ import {
   renderControlsContent,
   renderTermsContent,
   renderAboutContent,
+  versionLink,
   wireTermClicks,
 } from "../rules/view";
 import { setSfxEnabled, sfx } from "../sfx";
@@ -159,6 +161,8 @@ const SFX_PREVIEW: [keyof typeof sfx, string][] = [
 // valmiiden sanojen kielioppiteemoja (sija/luku/aikamuoto/…) muutaman päivätavoitteen verran.
 // PEHMEÄ: ei estä pelaamista, EI muuta pisteytystä/sanastoa/lautaa → ei riko siemenjakoa eikä
 // ennätyksiä. Domain src/domain/learn.ts (puhdas); tämä on vain näkymä + tallennus.
+declare const __APP_VERSION__: string;
+
 const LEARN_PROGRESS_KEY = "itu:learn:v1"; // LearnProgress (seen/hits/lastHit per teema)
 function loadLearnProgress(): LearnProgress {
   try {
@@ -1021,6 +1025,7 @@ function render(): void {
     <div class="sm-game">
     <header class="sm-head">
       <h1>Itu</h1>
+      ${versionLink(__APP_VERSION__, versionBadgeAttrs())}
       <span class="sm-seed">siemen: ${escapeHtml(seed)}</span>
       ${matchTag}
       <button class="sm-about-btn sm-about-head">ℹ️ Tietoja</button>
@@ -2608,6 +2613,13 @@ function wireEvents(): void {
       ui.panel = "rules";
       render();
     };
+  }
+  // Version linkki avaa muutoslokin uuteen välilehteen ja kuittaa päivitysmerkin.
+  for (const a of root.querySelectorAll<HTMLAnchorElement>(".sm-ver")) {
+    a.addEventListener("click", () => {
+      markVersionSeen();
+      for (const v of root.querySelectorAll(".sm-ver")) v.classList.remove("ver-new");
+    });
   }
   root.querySelector<HTMLButtonElement>("#sm-lock")?.addEventListener("click", endRound);
   root.querySelector<HTMLButtonElement>("#sm-status")?.addEventListener("click", () =>

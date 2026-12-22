@@ -141,6 +141,13 @@ declare const __BUILD_DATE__: string;
 const MAILTO = "mailto:no.jopas@gmail.com?subject=Itu-palaute";
 const KOFI = "https://ko-fi.com/tommih";
 
+const CHANGELOG_URL = "https://github.com/tommihaa/Itu/blob/main/CHANGELOG.md";
+
+/** Versio linkkinä muutoslokiin. Loki on vain repossa, joten peli ei kanna sen kopiota. */
+export function versionLink(text: string, badge = { cls: "", style: "" }): string {
+  return `<a class="sm-ver${badge.cls}" style="${badge.style}" href="${CHANGELOG_URL}" target="_blank" rel="noopener" title="Muutosloki">${escape(text)}</a>`;
+}
+
 /** Tietoja-välilehti: mikä Itu on, palautelinkit ja PWA-asennusohje. */
 export function renderAboutContent(): string {
   const paras = ABOUT_PARAS.map((p) => `<p>${escape(p)}</p>`).join("");
@@ -189,7 +196,7 @@ export function renderAboutContent(): string {
       <h3>${escape(CREDITS_TITLE)}</h3>
       <div class="sm-credits">${creditRows}</div>
     </section>`;
-  const version = `<p class="sm-about-version">Itu v${escape(__APP_VERSION__)} · ${escape(__BUILD_DATE__)}</p>`;
+  const version = `<p class="sm-about-version">${versionLink(`Itu v${__APP_VERSION__} · ${__BUILD_DATE__}`)}</p>`;
   return `
     <div class="sm-rules-doc">
       <h2>${escape(ABOUT_TITLE)}</h2>

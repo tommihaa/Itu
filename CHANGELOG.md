@@ -11,6 +11,13 @@ Kaikki merkittävät muutokset kirjataan tähän. Muoto noudattaa löyhästi
 > numerolla, aiemmat numerot ovat jälkikäteisiä nimilappuja jo tuotannossa olevalle
 > koodille. Tästä eteenpäin versio bumpataan ennen pushia, kuten Superjatsissa.
 
+## [0.15.0] – 2026-12-22
+
+### Lisätty
+- **Versionumero avaa muutoslokin.** Versio näkyy nyt pelin nimen vieressä. Kun peli on päivittynyt,
+  version ympärillä on purppura kehys, kunnes loki on avattu. Sama tapa kuin
+  Anti-Backgammonissa ja DG Androidissa.
+
 ## [0.14.1] – 2026-12-22
 
 ### Korjattu
