@@ -76,6 +76,9 @@ header.sm-head .sm-seed { color: var(--muted); font-size: 0.85rem; }
   padding: 0.45rem 0.8rem;
 }
 .sm-menu > .sm-bar-views { display: flex; }
+/* ℹ️ Tietoja: leveällä yläpalkin oikeassa reunassa, puhelimessa valikon viimeisenä. */
+.sm-about-menu { display: none; }
+.sm-about-head { margin-left: auto; padding: 0.15rem 0.6rem; font-size: 0.85rem; }
 .sm-bar-status { display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center; margin-left: auto; }
 .sm-bar-sep { width: 1px; align-self: stretch; min-height: 1.6rem; background: var(--line); margin: 0 0.35rem; }
 .sm-bar .sm-score { font-size: 1.05rem; color: var(--gold); }
@@ -979,6 +982,8 @@ input, textarea {
   .sm-rack-glabel:first-child { border-left: none; padding-left: 0; }
   /* Puhelin: näkymänapit ☰-valikon taakse → palkki lyhenee (vain 🎲 🔒 ☰ + tila). */
   .sm-menu-btn { display: inline-flex; align-items: center; }
+  .sm-about-menu { display: revert; }
+  .sm-about-head { display: none; }
   .sm-menu > .sm-bar-views { display: none; }
   .sm-menu-btn[aria-expanded="true"] ~ .sm-bar-views {
     display: flex;

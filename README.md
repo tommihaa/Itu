@@ -46,4 +46,4 @@ mukaisesti.
 
 Sanaston lähdeaineisto on eri asia ja sen ehdot ovat selvät: Kotuksen nykysuomen sanalista,
 CC BY 4.0, attribuutio [SANASTO.md](SANASTO.md#lähdeaineiston-attribuutio):ssä ja pelissä
-(Säännöt › Esittely › Sanaston lähde).
+(Tietoja › Sanaston lähde).

@@ -1023,6 +1023,7 @@ function render(): void {
       <h1>Itu</h1>
       <span class="sm-seed">siemen: ${escapeHtml(seed)}</span>
       ${matchTag}
+      <button class="sm-about-btn sm-about-head">ℹ️ Tietoja</button>
     </header>
     <div class="sm-bar">
       <div class="sm-bar-group sm-bar-actions">
@@ -1039,6 +1040,7 @@ function render(): void {
           <button id="sm-records">🏆 Ennätykset</button>
           <button id="sm-settings">⚙️ Asetukset</button>
           ${match ? "" : `<button id="sm-challenge">🎯 Haaste</button>`}
+          <button class="sm-about-btn sm-about-menu">ℹ️ Tietoja</button>
         </div>
       </div>
       <div class="sm-bar-status">
@@ -1155,7 +1157,7 @@ function renderRules(): void {
       <button id="sm-rules-close">← Takaisin peliin</button>
       <button id="sm-rules-print" class="sm-primary">Tulosta</button>
     </div>
-    <div class="sm-tabs sm-no-print" role="group" aria-label="Sääntöjen osio">${tab("words", "Sanat")}${tab("controls", "Ohjaus")}${tab("terms", "Termit")}${tab("about", "Esittely")}</div>
+    <div class="sm-tabs sm-no-print" role="group" aria-label="Sääntöjen osio">${tab("words", "Sanat")}${tab("controls", "Ohjaus")}${tab("terms", "Termit")}${tab("about", "Tietoja")}</div>
     ${content}
   `;
   wireTermClicks(root);
@@ -2593,9 +2595,20 @@ function wireEvents(): void {
     newRoll(randomSeed()),
   );
   root.querySelector<HTMLButtonElement>("#sm-rules")!.onclick = () => {
+    // Tiedoilla on oma nappi, joten Säännöt ei jää avautumaan Tietoja-välilehdelle.
+    if (ui.rulesTab === "about") ui.rulesTab = "words";
     ui.panel = "rules";
     render();
   };
+  // Kaksi nappia, joista vain toinen näkyy: leveällä ruudulla yläpalkissa (työkalupalkkiin se ei
+  // mahdu ilman kolmatta riviä), puhelimessa ☰ Lisää -valikossa. Ks. styles.css › .sm-about-btn.
+  for (const b of root.querySelectorAll<HTMLButtonElement>(".sm-about-btn")) {
+    b.onclick = () => {
+      ui.rulesTab = "about";
+      ui.panel = "rules";
+      render();
+    };
+  }
   root.querySelector<HTMLButtonElement>("#sm-lock")?.addEventListener("click", endRound);
   root.querySelector<HTMLButtonElement>("#sm-status")?.addEventListener("click", () =>
     announceNow(statusSpoken()),

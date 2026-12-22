@@ -141,7 +141,7 @@ declare const __BUILD_DATE__: string;
 const MAILTO = "mailto:no.jopas@gmail.com?subject=Itu-palaute";
 const KOFI = "https://ko-fi.com/tommih";
 
-/** "Esittely / Tietoja"-välilehti: mikä Itu on, palautelinkit ja PWA-asennusohje. */
+/** Tietoja-välilehti: mikä Itu on, palautelinkit ja PWA-asennusohje. */
 export function renderAboutContent(): string {
   const paras = ABOUT_PARAS.map((p) => `<p>${escape(p)}</p>`).join("");
   const links = `

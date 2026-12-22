@@ -11,6 +11,16 @@ Kaikki merkittävät muutokset kirjataan tähän. Muoto noudattaa löyhästi
 > numerolla, aiemmat numerot ovat jälkikäteisiä nimilappuja jo tuotannossa olevalle
 > koodille. Tästä eteenpäin versio bumpataan ennen pushia, kuten Superjatsissa.
 
+## [0.14.0] – 2026-12-22
+
+### Lisätty
+- **ℹ️ Tietoja omana nappinaan.** Esittely, palaute, Ko-fi-linkki, asennusohje ja sanaston
+  lähde olivat vain Sääntöjen välilehdellä. Nappi on leveällä näytöllä yläpalkissa ja
+  puhelimessa ☰ Lisää -valikossa.
+
+### Muutettu
+- Sääntöjen välilehti *Esittely* on nyt *Tietoja*, sama nimi kuin sisarpeleissä.
+
 ## [0.13.3] – 2026-10-20
 
 ### Muutettu

@@ -269,7 +269,7 @@ export const CONTROLS: RuleSection[] = [
   },
 ];
 
-// ── Esittely (Tietoja-välilehti) ─────────────────────────────────────────────
+// ── Tietoja-välilehden esittely ─────────────────────────────────────────────
 // Mikä Itu on + yksityisyyslupaus. Oma sisältö (ei kopioitu sisarpeleistä):
 // data on projektikohtaista, vaikka mekanismi on sama kuin Jakossa.
 export const ABOUT_TITLE = "Tietoja Itusta";
